@@ -1,0 +1,94 @@
+{
+  "name": "random_forest_inflation",
+  "version": "1.0.0",
+  "train_date": "2026-06-26T04:26:35.916985",
+  "feature_names": [
+    "likuiditas_m2",
+    "bi_rate",
+    "kurs_usd_idr",
+    "sentimen_socmed_It",
+    "sentimen_socmed_Is",
+    "sentimen_socmed_normalized",
+    "sentimen_news_It",
+    "sentimen_news_Is",
+    "sentimen_news_normalized",
+    "likuiditas_m2_lag1",
+    "bi_rate_lag1",
+    "kurs_usd_idr_lag1",
+    "sentimen_socmed_It_lag1",
+    "sentimen_socmed_Is_lag1",
+    "sentimen_socmed_normalized_lag1",
+    "sentimen_news_It_lag1",
+    "sentimen_news_Is_lag1",
+    "sentimen_news_normalized_lag1"
+  ],
+  "metrics": {
+    "mae": 0.22453846153846066,
+    "mse": 0.10072710923076808,
+    "rmse": 0.3173753443964545,
+    "r2": 0.8917371562346184
+  },
+  "params": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "criterion": "squared_error",
+    "max_depth": null,
+    "max_features": 1.0,
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 100,
+    "n_jobs": -1,
+    "oob_score": false,
+    "random_state": 42,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "description": "Random Forest for Indonesian inflation prediction",
+  "extra": {
+    "metrics_real": {
+      "mae": 0.22453846153846066,
+      "mse": 0.10072710923076808,
+      "rmse": 0.3173753443964545,
+      "r2": 0.8917371562346184
+    },
+    "cv_results": [
+      {
+        "fold": 1,
+        "train_r2": 0.8970295054062996,
+        "test_r2": -47.17745657084212,
+        "test_rmse": 1.250664392766237,
+        "test_mae": 1.226833333333336
+      },
+      {
+        "fold": 2,
+        "train_r2": 0.9124958944835801,
+        "test_r2": -46.43111162836774,
+        "test_rmse": 1.6310604985714061,
+        "test_mae": 1.6134333333333342
+      },
+      {
+        "fold": 3,
+        "train_r2": 0.8633998628271876,
+        "test_r2": -24.353203171642196,
+        "test_rmse": 0.38857741828367054,
+        "test_mae": 0.35383333333333705
+      }
+    ],
+    "l2_norms": {
+      "likuiditas_m2": 31664295.809950065,
+      "bi_rate": 21.853203426500198,
+      "kurs_usd_idr": 57522.63603206356,
+      "sentimen_socmed_It": 1.777051247609594,
+      "sentimen_socmed_Is": 144622.82710208648,
+      "sentimen_socmed_normalized": 1.0379579076326415,
+      "sentimen_news_It": 0.6189910849340633,
+      "sentimen_news_Is": 8643.108526450424,
+      "sentimen_news_normalized": 1.4501859943708764
+    }
+  }
+}

@@ -1,0 +1,38 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+dist/
+build/
+.venv/
+venv/
+
+# Data — raw & processed (can be regenerated)
+data/count_data/
+data/processed/
+data/raw/
+
+# Models (can be retrained)
+models/*.joblib
+
+# Notebooks (exploratory)
+notebooks/*.ipynb
+
+# Generated dashboard output
+dashboard/index.html
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+prompts
